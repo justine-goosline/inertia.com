@@ -15,6 +15,7 @@ class CreateUsersTable extends Migration
     {
         Schema::create('users', function (Blueprint $table) {
             $table->id();
+            $table->unsignedBigInteger('sponsor_id')->nullable()->default(null);
             $table->unsignedBigInteger('github_api_id');
             $table->string('github_api_login');
             $table->string('github_api_access_token');
